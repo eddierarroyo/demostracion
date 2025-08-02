@@ -1,0 +1,363 @@
+/* Tipografía y base */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #fdfaf6;
+  color: #3a3a3a;
+}
+
+/* Encabezado */
+header {
+  background: #5c4434; /* tono madera oscura */
+  color: #fff;
+  padding: 1.2em 2em;
+}
+
+nav a {
+  color: #fff;
+  margin-right: 1.5em;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Banner */
+.banner {
+  background-image: url('../img/banner.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+  background-blend-mode: overlay;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.banner h1 {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.banner p {
+  font-size: 1.3em;
+}
+
+/* Sección Quiénes somos */
+.quienes-somos {
+  background: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.quienes-somos .contenido {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.quienes-somos h2 {
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  color: #5c4434;
+}
+
+.quienes-somos .info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+  justify-content: center;
+}
+
+.imagen-nosotros {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.texto p {
+  font-size: 1.1em;
+  line-height: 1.7;
+  color: #555;
+  text-align: left;
+}
+
+/* Categorías */
+.categorias {
+  background: #f8f3ee;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.categorias h2 {
+  font-size: 2em;
+  margin-bottom: 25px;
+  color: #5c4434;
+}
+
+.grid-categorias {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.btn-categoria {
+  background: #8c6e5a;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-categoria:hover {
+  background: #a47c5c;
+}
+
+/* Contacto */
+.contacto {
+  background: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contacto h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+  color: #5c4434;
+}
+
+.contacto p {
+  margin-bottom: 20px;
+  font-size: 1.1em;
+}
+
+.btn-whatsapp {
+  background-color: #25d366;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: background 0.3s;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe5d;
+}
+
+/* Ubicación */
+.ubicacion {
+  background: #f4ede6;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.ubicacion .contenido {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.ubicacion h2 {
+  font-size: 2em;
+  margin-bottom: 10px;
+  color: #5c4434;
+}
+
+.ubicacion p {
+  margin-bottom: 25px;
+  font-size: 1.1em;
+}
+
+.mapa iframe {
+  width: 100%;
+  height: 350px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Productos recientes */
+.producto {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.producto img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  background: #5c4434;
+  color: white;
+  text-align: center;
+  padding: 1em;
+  margin-top: 2em;
+}
+
+
+/* LOGIN ADMIN */
+.login-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    background-color: #f9f9f9;
+}
+
+.login-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.login-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.login-form button {
+    width: 100%;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background-color: #0056b3;
+}
+
+
+
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* Contenedor principal del panel de administración */
+.admin-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Títulos */
+.admin-container h2 {
+    text-align: center;
+    font-size: 2em;
+    color: #5c4434;
+    margin-bottom: 20px;
+}
+
+/* Formulario de productos */
+.form-producto input,
+.form-producto textarea,
+.form-producto select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.form-producto button {
+    padding: 12px 20px;
+    background-color: #7f5539;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.form-producto button:hover {
+    background-color: #a47148;
+}
+
+/* Tabla de productos */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.admin-table th {
+    background-color: #f4f1ee;
+    color: #5c4434;
+}
+
+.admin-table td img {
+    border-radius: 6px;
+}
+
+/* Botones de acciones */
+.admin-table .btn-editar,
+.admin-table .btn-eliminar {
+    padding: 8px 15px;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.admin-table .btn-editar {
+    background-color: #4e89ae;
+}
+
+.admin-table .btn-editar:hover {
+    background-color: #6fa3c7;
+}
+
+.admin-table .btn-eliminar {
+    background-color: #b0413e;
+}
+
+.admin-table .btn-eliminar:hover {
+    background-color: #d9534f;
+}
+
+
